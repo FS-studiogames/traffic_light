@@ -18,12 +18,15 @@ def wait_time(color):
 
 def car_speed(color, speed):
     if color == "green":
-        return speed == 8
-        
+        speed == 8
+        return speed
+
     elif color == "yellow":
-        return speed == 4
-    
-    return speed == 0      
+        half_of_speed = speed / 2 
+        return half_of_speed
+
+    elif color == "red":    
+        return speed == 0 
 
 
 def can_cross(color):
